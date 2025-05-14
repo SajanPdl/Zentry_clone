@@ -61,6 +61,7 @@ header {
   position: relative;
   width: 100%;
   height: 100vh;
+  top: 80px;
   overflow: hidden;
 }
 .hero-vid {
@@ -442,6 +443,7 @@ animation-timeline: view(70% 5%);
 
   }
   .hero-info{
+
     left: 5%;
   }
   .hero-section h1{
